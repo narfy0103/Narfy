@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+    <title>Em Construção - NARFY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="imgs/rwe-removebg-preview.png">
+    <style>
+        .em-construcao {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: calc(100vh - 80px);
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .em-construcao img {
+            max-width: 100%;
+            height: auto;
+            max-height: 400px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+        .em-construcao h1 {
+            font-size: 2.8rem;
+            color: var(--accent);
+            font-family: 'Creepster', cursive;
+            margin: 20px 0;
+            letter-spacing: 1px;
+        }
+        .em-construcao p {
+            font-size: 1.1rem;
+            color: #bbb;
+            margin: 12px 0;
+            line-height: 1.6;
+            max-width: 600px;
+        }
+        .em-construcao a {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 12px 28px;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: background 0.2s, transform 0.1s;
+        }
+        .em-construcao a:hover {
+            background: var(--accent-2);
+            transform: translateY(-2px);
+        }
+        @media (max-width: 768px) {
+            .em-construcao {
+                min-height: calc(100vh - 60px);
+                padding: 30px 16px;
+            }
+            .em-construcao h1 {
+                font-size: 2.2rem;
+            }
+            .em-construcao p {
+                font-size: 1rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .em-construcao {
+                min-height: calc(100vh - 50px);
+                padding: 20px 12px;
+            }
+            .em-construcao img {
+                max-height: 300px;
+                margin-bottom: 16px;
+            }
+            .em-construcao h1 {
+                font-size: 1.8rem;
+            }
+            .em-construcao p {
+                font-size: 0.95rem;
+            }
+            .em-construcao a {
+                width: 100%;
+                padding: 14px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imgs/rwe-removebg-preview.png" alt="Logo NARFY">
+    </header>
+
+    <section class="em-construcao">
+        <img src="imgs/em construcao.PNG" alt="Em Construção">
+        <h1>Estamos em Construção</h1>
+        <p>Volte em breve para conferir as novidades da NARFY! </p>
+    </section>
+
+    <footer>
+        <p>© 2025 NARFY. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
